@@ -6,6 +6,7 @@ This is a list of resources for my discussion of HTML and CSS for the Women Who 
 # CSS
 ## Basic
 * [Mastering the Cascade (Amber Weinberg)](http://www.amberweinberg.com/mastering-the-cascade/)
+One of my biggest frustrations when working with CSS is the Style That Will Not Change. About 95% of the time, this is caused by my overlooking something higher up in the cascade. In this blog post, Amber explains how the cascade works.
 
 ## Grid
 * [Layout Land (Jen Simmons)](https://www.youtube.com/channel/UC7TizprGknbDalbHplROtag)
