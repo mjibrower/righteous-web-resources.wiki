@@ -1,4 +1,4 @@
-This is a list of resources for my discussion of HTML and CSS for the Women Who Code Tulsa meeting on June 24th.
+This is a list of resources for my discussion of HTML and CSS for the Women Who Code Tulsa meeting on June 24th. It's intended to be a living document, with contributions from other WWC-Tulsa members.
 
 # HTML
 * 
