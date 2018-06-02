@@ -12,7 +12,7 @@ This is a list of resources for my discussion of HTML and CSS for the Women Who 
 A series of short tutorials for some neat effects with Grid. Very inspirational (and I love Jen's extremely chill delivery). 
 * [Grid by Example (Rachel Andrew)](https://gridbyexample.com/)
 A comprehensive explanation of Grid, with a HUGE collection of sample layouts to take a look at.
-* [Build a Responsive Grid CSS Website Layout From Scratch (Brad Traversy)] (https://www.youtube.com/watch?v=moBhzSC455o)
+* [Build a Responsive Grid CSS Website Layout From Scratch (Brad Traversy)](https://www.youtube.com/watch?v=moBhzSC455o)
 In less than an hour, you can build a really nice basic Grid-based site with this tutorial. 
 
 # Articles
