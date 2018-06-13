@@ -24,6 +24,8 @@ In less than an hour, you can build a really nice basic Grid-based site with thi
 
 # Accessibility
 * [An exhaustive list of accessibility resources from A11y](https://a11yproject.com/resources) A huge list of accessibility resources, updated frequently
+* This series: 
+** [Writing CSS with Accessibility in Mind (Manuel Matuzovic)](https://medium.com/@matuzo/writing-css-with-accessibility-in-mind-8514a0007939)
 
 # Frameworks
 * [The thing that drives me up the wall about Bootstrap](https://getbootstrap.com/docs/3.3/css/#grid-example-basic)
