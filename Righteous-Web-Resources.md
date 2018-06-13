@@ -1,7 +1,11 @@
 This is a list of resources for my discussion of HTML and CSS for the Women Who Code Tulsa meeting on June 24th. It's intended to be a living document, with contributions from other WWC-Tulsa members.
 
 # General
+## Resources
 * [Caniuse](https://caniuse.com/) A useful resource for finding out which browsers support specific features. 
+## Articles
+* [You Might Not Need a CSS Framework](https://hacks.mozilla.org/2016/04/you-might-not-need-a-css-framework/)
+* [The Cult of the Complex (Jeffrey Zeldman)](http://alistapart.com/article/cult-of-the-complex)
 
 # HTML
 
@@ -22,6 +26,3 @@ In less than an hour, you can build a really nice basic Grid-based site with thi
 * [The thing that drives me up the wall about Bootstrap](https://getbootstrap.com/docs/3.3/css/#grid-example-basic)
 The class names. I hate it when classes are named after their location in the design rather than their function. But maybe that's just me.
 
-# Articles
-* [You Might Not Need a CSS Framework](https://hacks.mozilla.org/2016/04/you-might-not-need-a-css-framework/)
-* [The Cult of the Complex (Jeffrey Zeldman)](http://alistapart.com/article/cult-of-the-complex)
