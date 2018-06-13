@@ -1,7 +1,9 @@
 This is a list of resources for my discussion of HTML and CSS for the Women Who Code Tulsa meeting on June 24th. It's intended to be a living document, with contributions from other WWC-Tulsa members.
 
+# General
+* [Caniuse](https://caniuse.com/) A useful resource for finding out which browsers support specific features. 
+
 # HTML
-* 
 
 # CSS
 ## Basic
