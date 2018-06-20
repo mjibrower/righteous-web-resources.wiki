@@ -13,9 +13,11 @@ This is a list of resources for my discussion of HTML and CSS for the Women Who 
 * [Jen Simmons](https://twitter.com/jensimmons) Jen is a developer advocate at Mozilla and one of the founding mothers of CSS. She is also responsible for the excellent YouTube series Layout Land.
 
 # HTML
+* [HTML at MDN (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
 # CSS
 ## Basic
+* [CSS at MDN](https://developer.mozilla.org/en-US/docs/Web/CSS)
 * [Mastering the Cascade (Amber Weinberg)](http://www.amberweinberg.com/mastering-the-cascade/)
 One of my biggest frustrations when working with CSS is the Style That Will Not Change. About 95% of the time, this is caused by my overlooking something higher up in the cascade. In this blog post, Amber explains how the cascade works.
 
