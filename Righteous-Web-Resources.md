@@ -41,7 +41,7 @@ In less than an hour, you can build a really nice basic Grid-based site with thi
 The class names. I hate it when classes are named after their location in the design rather than their function. But maybe that's just me.
 * ...but at least they tell you what you might need to change to make Bootstrap projects accessible: [Accessibility](https://getbootstrap.com/docs/4.0/getting-started/accessibility/)
 ## A few frameworks
-* Zurb Foundation
-* Skeleton
-* Semantic UI
+* [Zurb Foundation](https://foundation.zurb.com) Foundation is very invested in accessibility. 
+* [Skeleton](http://getskeleton.com) Skeleton is a really, really basic HTML/CSS boilerplate. No classes with names like "right-middle-col12" here. 
+
 
