@@ -28,6 +28,8 @@ A series of short tutorials for some neat effects with Grid. Very inspirational 
 A comprehensive explanation of Grid, with a HUGE collection of sample layouts to take a look at.
 * [Build a Responsive Grid CSS Website Layout From Scratch (Brad Traversy)](https://www.youtube.com/watch?v=moBhzSC455o)
 In less than an hour, you can build a really nice basic Grid-based site with this tutorial. 
+## In a CMS
+*[Why Your Custom CSS Doesn't Work in WordPress and How to Fix It](http://mediatemple.net/blog/tips/why-your-custom-css-doesnt-work-in-wordpress-and-how-to-fix-it/) Excellent overview of how the cascade can trip you up, specific to WordPress. Includes links to some debugging plugins. 
 
 # Accessibility
 * [An exhaustive list of accessibility resources from A11y](https://a11yproject.com/resources) A huge list of accessibility resources, updated frequently
