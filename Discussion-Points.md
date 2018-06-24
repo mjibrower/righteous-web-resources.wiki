@@ -6,3 +6,4 @@ Here are some starting points for discussion in the 6/24/2018 Women Who Code - T
 * Which frameworks/CMSes are easiest to figure out when it comes to what's going on behind the scenes? Which are the hardest? Which ones make you do this more?
 * Where are the templates in WordPress/Drupal/Rails/Django/[other framework]?
 
+
