@@ -2,8 +2,7 @@
 
 ## What and Why
 * [HTML Rocks talks about semantics](https://www.html5rocks.com/en/features/semantics) 
-_> The Web is text and text has a meaning. _
-If you read only one of the resources I've linked to here, read this one. :-)
+If you read only one of the resources I've linked to here, read this one.
 * [Why Use Semantic HTML?](https://www.lifewire.com/why-use-semantic-html-3468271) Gives a good overview and a list of tags. 
 ## SEO
 SEO is a moving target, but you can improve your SEO by optimizing your HTML. 
