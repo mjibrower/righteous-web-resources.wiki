@@ -29,6 +29,10 @@ SEO is a moving target, but you ~~can~~ might be able to improve your SEO by opt
 * [Mastering the Cascade (Amber Weinberg)](http://www.amberweinberg.com/mastering-the-cascade/)
 One of my biggest frustrations when working with CSS is the Style That Will Not Change. About 95% of the time, this is caused by my overlooking something higher up in the cascade. In this blog post, Amber explains how the cascade works.
 
+## CSS Preprocessors and other interesting things
+* SASS, LESS, etc. 
+* [CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) (or... you might not need a preprocessor!)
+
 ## Grid
 * [Layout Land (Jen Simmons)](https://www.youtube.com/channel/UC7TizprGknbDalbHplROtag)
 A series of short tutorials for some neat effects with Grid. Very inspirational (and I love Jen's extremely chill delivery). 
@@ -52,10 +56,21 @@ From A List Apart.
 
 
 # Frameworks and CMSes
+## WordPress
 * [HTML and CSS Basics for WordPress (Chuck Grimmett)](http://www.cagrimmett.com/development/2017/04/24/tools-for-learning-css.html)
+* [The WordPress template hierarchy](https://developer.wordpress.org/themes/basics/template-hierarchy/) The WordPress template hierarchy: this is where you can find out what template governs what page. VERY HELPFUL.
+
+## Bootstrap
 * [The thing that drives me up the wall about Bootstrap](https://getbootstrap.com/docs/3.3/css/#grid-example-basic)
 The class names. I hate it when classes are named after their location in the design rather than their function. But maybe that's just me.
 * ...but at least they tell you what you might need to change to make Bootstrap projects accessible: [Accessibility](https://getbootstrap.com/docs/4.0/getting-started/accessibility/)
+
+## Ruby on Rails
+* [Layouts and Rendering](http://guides.rubyonrails.org/v2.3/layouts_and_rendering.html) Just what it sounds like. 
+
+## Drupal
+
+
 ## A few frameworks
 * [Zurb Foundation](https://foundation.zurb.com) Foundation is very invested in accessibility. 
 * [Skeleton](http://getskeleton.com) Skeleton is a really, really basic HTML/CSS boilerplate. No classes with names like "right-middle-col12" here. 
