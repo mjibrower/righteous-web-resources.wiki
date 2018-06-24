@@ -34,10 +34,7 @@ One of my biggest frustrations when working with CSS is the Style That Will Not 
 ## CSS Preprocessors and other interesting things
 * SASS, LESS, etc. 
 * [CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) (or... you might not need a preprocessor!)
-* [Fontawesome](https://fontawesome.com/) Vector icons and neat things to use. 
-* [Pexels](https://www.pexels.com/) Free stock photos for your websites.
-* [Unsplash](https://unsplash.com/) Free photos from contributors.
-* [Bootsnipp](https://bootsnipp.com/) Forms and other assets and snippets to use in Bootstrap.
+
 
 ## Grid
 * [Layout Land (Jen Simmons)](https://www.youtube.com/channel/UC7TizprGknbDalbHplROtag)
@@ -84,6 +81,10 @@ The class names. I hate it when classes are named after their location in the de
 ## Tools
 * [Caniuse](https://caniuse.com/) A useful resource for finding out which browsers support specific features. 
 * [Accessibility Testing Tools](https://css-tricks.com/accessibility-testing-tools/) A recent (Dec. 2017) list of accessibility testing tools from CSS Tricks.
+* [Fontawesome](https://fontawesome.com/) Vector icons and neat things to use. 
+* [Pexels](https://www.pexels.com/) Free stock photos for your websites.
+* [Unsplash](https://unsplash.com/) Free photos from contributors.
+* [Bootsnipp](https://bootsnipp.com/) Forms and other assets and snippets to use in Bootstrap.
 
 ## Twitter feeds
 
