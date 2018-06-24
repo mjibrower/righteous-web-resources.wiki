@@ -1,7 +1,7 @@
 # Semantic HTML
 
 ## What and Why
-* In HTML, every tag means something. `<h1>` doesn't just mean "use the largest possible text and make it bold"; it means "This is a top-level heading." We can use CSS to make any element look any way: `<h1>` can be tiny and light, if we want. But screen readers and search engines (or web crawlers) don't care if it's big and bold or nearly unreadable by humans; they look for the HTML tags they've been told to look for. 
+* In HTML, every tag means something. `<h1>` doesn't just mean "use the largest possible text and make it bold"; it means "This is a top-level heading." We can use CSS to make any element look any way: `<h1>` can be tiny and light, if we want. But screen readers and search engines (or web crawlers) don't care if it's big and bold or nearly unreadable by humans; they look for the HTML tags they've been told to look for. A great example of this is [`display: none` vs. `visibility: hidden`](https://www.lifewire.com/display-none-vs-visibility-hidden-3466884). 
 * [HTML Rocks talks about semantics](https://www.html5rocks.com/en/features/semantics) 
 If you read only one of the resources I've linked to here, read this one.
 * [Why Use Semantic HTML?](https://www.lifewire.com/why-use-semantic-html-3468271) Gives a good overview and a list of tags. 
