@@ -6,11 +6,6 @@ This is a list of resources for my discussion of HTML and CSS for the Women Who 
 * [You Might Not Need a CSS Framework](https://hacks.mozilla.org/2016/04/you-might-not-need-a-css-framework/)
 * [The Cult of the Complex (Jeffrey Zeldman)](http://alistapart.com/article/cult-of-the-complex)
 
-## Twitter feeds
-* [Me!](http://www.twitter.com/vintagereader) (If you don't mind a lot of editors, animals, and politics along with your web standards advocacy)
-* [Amber Weinberg](https://twitter.com/amberweinberg) Amber is a web developer and standards advocate. She maintains an excellent blog and has no time for jerks. 
-* [Jen Simmons](https://twitter.com/jensimmons) Jen is a developer advocate at Mozilla and one of the founding mothers of CSS. She is also responsible for the excellent YouTube series Layout Land.
-
 # HTML (general)
 * [HTML at MDN (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
@@ -69,3 +64,9 @@ The class names. I hate it when classes are named after their location in the de
 * [Caniuse](https://caniuse.com/) A useful resource for finding out which browsers support specific features. 
 * [Accessibility Testing Tools](https://css-tricks.com/accessibility-testing-tools/) A recent (Dec. 2017) list of accessibility testing tools from CSS Tricks.
 
+## Twitter feeds
+
+* [Amber Weinberg](https://twitter.com/amberweinberg) Amber is a web developer and standards advocate. She maintains an excellent blog and has no time for jerks. 
+* [Jen Simmons](https://twitter.com/jensimmons) Jen is a developer advocate at Mozilla and one of the founding mothers of CSS. She is also responsible for the excellent YouTube series Layout Land.
+
+## Blogs
