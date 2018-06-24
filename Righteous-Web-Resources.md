@@ -5,9 +5,11 @@ This is a list of resources for my discussion of HTML and CSS for the Women Who 
 ## Articles
 * [You Might Not Need a CSS Framework](https://hacks.mozilla.org/2016/04/you-might-not-need-a-css-framework/)
 * [The Cult of the Complex (Jeffrey Zeldman)](http://alistapart.com/article/cult-of-the-complex)
+* [Tips for Debugging HTML and CSS](http://blog.teamtreehouse.com/tips-debugging-html-css) Excellent tips and tools from Treehouse.
 
 # HTML (general)
 * [HTML at MDN (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+* [WTF, HTML and CSS?](http://wtfhtmlcss.com/) Many of the problems you commonly find when troubleshooting HTML and CSS are right here. :-) (Not necessarily up-to-date for current browsers, though)
 
 # Semantic HTML
 
