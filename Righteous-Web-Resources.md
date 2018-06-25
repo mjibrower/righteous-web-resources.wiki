@@ -30,6 +30,7 @@ SEO is a moving target, but you ~~can~~ might be able to improve your SEO by opt
 * [CSS at MDN](https://developer.mozilla.org/en-US/docs/Web/CSS)
 * [Mastering the Cascade (Amber Weinberg)](http://www.amberweinberg.com/mastering-the-cascade/)
 One of my biggest frustrations when working with CSS is the Style That Will Not Change. About 95% of the time, this is caused by my overlooking something higher up in the cascade. In this blog post, Amber explains how the cascade works.
+* [Getting Started with CSS Layout (Rachel Andrew)](https://www.smashingmagazine.com/2018/05/guide-css-layout/)
 
 ## CSS Preprocessors and other interesting things
 * SASS, LESS, etc. 
